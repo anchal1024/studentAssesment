@@ -1,0 +1,128 @@
+.descriptive-feedback {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.feedback-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feedback-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.feedback-card.excellent {
+  border-left-color: #4caf50;
+  background: linear-gradient(to right, rgba(76, 175, 80, 0.05), white);
+}
+
+.feedback-card.good {
+  border-left-color: #ff9800;
+  background: linear-gradient(to right, rgba(255, 152, 0, 0.05), white);
+}
+
+.feedback-card.needs-improvement {
+  border-left-color: #f44336;
+  background: linear-gradient(to right, rgba(244, 67, 54, 0.05), white);
+}
+
+.feedback-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.feedback-header h3,
+.feedback-header h4 {
+  margin: 0;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.feedback-header h4 {
+  font-size: 1.1rem;
+}
+
+.feedback-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.feedback-card.excellent .feedback-badge {
+  background: #4caf50;
+  color: white;
+}
+
+.feedback-card.good .feedback-badge {
+  background: #ff9800;
+  color: white;
+}
+
+.feedback-card.needs-improvement .feedback-badge {
+  background: #f44336;
+  color: white;
+}
+
+.skill-score-badge {
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: #667eea;
+  color: white;
+}
+
+.feedback-message {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.overall-feedback {
+  margin-bottom: 10px;
+}
+
+.skill-feedback-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section-subtitle {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .feedback-card {
+    padding: 20px;
+  }
+
+  .feedback-header h3 {
+    font-size: 1.1rem;
+  }
+
+  .feedback-header h4 {
+    font-size: 1rem;
+  }
+
+  .feedback-message {
+    font-size: 0.95rem;
+  }
+}
+

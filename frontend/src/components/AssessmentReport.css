@@ -1,0 +1,224 @@
+.assessment-report {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.report-header {
+  background: #f5f7fa;
+  padding: 30px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.profile-left {
+  flex-shrink: 0;
+}
+
+.profile-picture-container {
+  position: relative;
+}
+
+.profile-picture {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #48c6ef 100%);
+  padding: 4px;
+  position: relative;
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #48c6ef 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.verified-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 32px;
+  height: 32px;
+  background: #4caf50;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.profile-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.student-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a237e;
+  margin: 0;
+}
+
+.student-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #546e7a;
+  font-size: 0.95rem;
+}
+
+.detail-icon {
+  color: #546e7a;
+  flex-shrink: 0;
+}
+
+.profile-metrics {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.metric-pill {
+  padding: 12px 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: 600;
+}
+
+.metric-assessments {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.metric-average {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.metric-completion {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.metric-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.metric-label {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.report-content {
+  padding: 40px;
+}
+
+.report-content section {
+  margin-bottom: 50px;
+}
+
+.report-content section:last-child {
+  margin-bottom: 0;
+}
+
+.overall-score-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border-radius: 20px;
+  margin-bottom: 60px !important;
+}
+
+.report-content h2 {
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #667eea;
+}
+
+@media (max-width: 768px) {
+  .report-header {
+    padding: 20px;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+  }
+
+  .profile-right {
+    align-items: center;
+    width: 100%;
+  }
+
+  .student-name {
+    font-size: 1.75rem;
+  }
+
+  .student-details {
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .profile-metrics {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .metric-pill {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+  }
+
+  .report-content {
+    padding: 30px 20px;
+  }
+
+  .report-content h2 {
+    font-size: 1.5rem;
+  }
+}
+
